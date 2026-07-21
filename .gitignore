@@ -4,10 +4,8 @@ __pycache__/
 .venv/
 venv/
 env/
-.env
 credentials.json
 token.json
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -19,3 +17,5 @@ dist/
 .coverage
 htmlcov/
 .ipynb_checkpoints/
+config.bat
+node_modules

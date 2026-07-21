@@ -126,13 +126,13 @@ downloaded from Google Cloud Console.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/email_automation_agent.git
+git clone https://github.com/Abdullahalam379/email-automation-agent.git
 ```
 
 ### Navigate into the project
 
 ```bash
-cd email_automation_agent
+cd email-automation-agent
 ```
 
 ### Create a virtual environment
@@ -181,7 +181,7 @@ credentials.json
 python app/main.py
 ```
 
-The first run will open a browser asking you to authorize your Gmail account.
+The first run will open a browser asking you to authorize your Gmail account.Check the permission to read and draft your email account.
 
 After authorization, a `token.json` file will be generated automatically.
 
